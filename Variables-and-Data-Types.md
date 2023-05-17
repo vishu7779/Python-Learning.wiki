@@ -37,4 +37,39 @@ b = 4
 print(bool(a==b)) #It will print "False"
 print (a==b) #It will print "False"
 
-4. 
+4. List data type : most flexible and powerful data type which is declare in [] separated by ','. Can be accessed using [] or [:].
+- stores multiple data types simultaneously.
+- list are mutable (value can be changed/inserted)
+- have some built-in methods such as append(), insert(index, value), clear(), reverse(), sort(), count(item), index() etc.
+
+a = [10. 10.0, "Ram"]
+
+5. Tuple data type : Similar to List but it non-mutable or we can say that it read only. We can not insert/change data in Tuple. Data kept in () and item separated by ','.
+
+a = (10, 10.0, "Ram")
+
+6. Range data type : Built-in function in Python used to create sequence of number starting from '0' and increment by 1. We use this with for and while loop.
+
+range(start, stop, step)
+start -> by default 0, optional
+stop -> mandatory to provide value
+step -> by default 1, optional
+
+for i in range(5):
+  print(i)
+o/p -> 0, 1, 2, 3, 4
+
+for i in range(1, 5, 2):
+  print(i)
+o/p -> 1, 3
+
+7. Dictionary data type : Kind of hash table type and store key:value pair enclosed in {}.
+
+a = {"Name": "Ram", "age": 22, "Married": True}
+
+print (a.keys())   # Prints all the keys
+print (a.values()) # Prints all the values
+print (a["Name"]) # Print "Ram"
+a ["Mother"] = "Sima" # Append key:value
+del.a["age"] # To delete
+

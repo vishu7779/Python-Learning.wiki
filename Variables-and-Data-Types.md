@@ -73,3 +73,15 @@ print (a["Name"]) # Print "Ram"
 a ["Mother"] = "Sima" # Append key:value
 del.a["age"] # To delete
 
+## Data Type conversion:
+
+Implicit conversion (automatic type conversion) : In some situation Python automatically convert data type from one to another.
+
+a = 10 # Int
+b = 22.25 # Float
+c = a + b
+print (c) # o/p will be "32.25"
+print (type(c)) # Float, python always convert smaller to larger data type to avoid loss of data
+
+Explicit conversion (manual type conversion) : Here we convert data type using built-in function like int(), float(), str() etc. This also known as type casting (changing), as we are changing the data type.
+
